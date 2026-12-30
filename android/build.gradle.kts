@@ -1,6 +1,5 @@
 plugins {
     id("com.android.library")
-    id("org.jetbrains.kotlin.android")
 }
 
 group = "com.adivery.plugin"
@@ -26,5 +25,5 @@ android {
 }
 
 dependencies {
-    implementation("com.adivery:sdk:4.10.0")
+    implementation("com.adivery:sdk:4.10.1")
 }
