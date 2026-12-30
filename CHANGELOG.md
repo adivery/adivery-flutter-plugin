@@ -1,3 +1,7 @@
+#4.10.1
+* Removed the unused Kotlin Gradle Plugin from the Java-only Android wrapper to resolve Flutter's built-in Kotlin compatibility warning.
+* Updated the Adivery Android SDK to 4.10.1. Ad requests recover after temporary connectivity failures, and network stream lookups are safe during concurrent list updates.
+
 #4.10.0
 * Updated the Adivery Android SDK to 4.10.0, the stable release of the 4.10.0 line. Apps on `adivery: ^4.9.0` now pick it up.
 * Includes everything from 4.10.0-alpha.1 to 4.10.0-alpha.3: the OfferWall format, `AdiveryPlugin.setUserId()`, native ads that wait for their icon and image, host fallbacks during SDK initialization, and crash fixes.
